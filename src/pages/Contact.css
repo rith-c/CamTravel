@@ -1,0 +1,42 @@
+.contact-form {
+  max-width: 680px;
+  margin: auto;
+  padding: 32px;
+  display: grid;
+  gap: 18px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 35px #063d3510;
+}
+
+.contact-form label {
+  display: grid;
+  gap: 8px;
+  color: #28514d;
+  font-weight: 800;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #cce6e0;
+  border-radius: 10px;
+  outline: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  border-color: #00b9a9;
+  box-shadow: 0 0 0 3px #00b9a91c;
+}
+
+.contact-form .primary-button {
+  border: 0;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.success-message {
+  margin: 0;
+  color: #008f55;
+  font-weight: 800;
+}

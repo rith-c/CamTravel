@@ -1,0 +1,28 @@
+.why-section {
+  padding: 75px 6%;
+  background: #f7fffd;
+}
+
+.benefit-grid {
+  width: min(1120px, 100%);
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.benefit-card {
+  padding: 30px;
+  border: 1px solid #d9f2ed;
+  border-radius: 18px;
+  background: white;
+  text-align: center;
+}
+
+.benefit-card > span { font-size: 2.3rem; }
+.benefit-card h3 { color: #087f75; }
+.benefit-card p { color: #718187; line-height: 1.7; }
+
+@media (max-width: 700px) {
+  .benefit-grid { grid-template-columns: 1fr; }
+}
